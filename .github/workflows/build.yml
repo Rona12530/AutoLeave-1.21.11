@@ -20,4 +20,3 @@ jobs:
           name: AutoLeave-1.21.11
           path: |
             build/libs/AutoLeave-*.jar
-            !build/libs/*-sources.jar
