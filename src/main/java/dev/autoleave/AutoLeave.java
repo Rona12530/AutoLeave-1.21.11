@@ -172,7 +172,7 @@ public final class AutoLeave {
     }
 
     private static void beep(MinecraftClient mc, float pitch) {
-        mc.getSoundManager().play(PositionedSoundInstance.master(
+        mc.getSoundManager().play(PositionedSoundInstance.ui(
                 SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, pitch, 0.8f));
     }
 
